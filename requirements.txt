@@ -1,0 +1,15 @@
+torch>=2.2
+torchvision>=0.17
+numpy
+pandas
+pillow
+opencv-python-headless
+scikit-learn
+scikit-image
+imagehash
+matplotlib
+python-telegram-bot>=21
+python-dotenv
+flask
+# optional: iPhone .heic photos
+# pillow-heif
