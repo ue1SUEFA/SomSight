@@ -18,3 +18,19 @@ models/reference_mobilenetv2.pt
 
 .DS_Store
 .ipynb_checkpoints/
+
+# big local files
+data/videos/
+data/frames_tmp/
+data/frames_r2/
+data/frames_r3/
+data/frames_tm/
+data/tm_test/
+data/*.zip
+somsight_*.zip
+v4_install.zip
+collection.zip
+team_commits/
+SomSight_Report_Apex.pdf
+SomSight_train_colab.ipynb
+models/*.bak
